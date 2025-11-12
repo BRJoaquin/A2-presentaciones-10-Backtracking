@@ -1299,19 +1299,15 @@ Consejos para implementar y debuggear
 
 - Es casi **imposible debuggear** o hacer pruebas a mano debido a las ramificaciones
 - Usa **prints** estratégicos para ver el flujo de ejecución
-- Implementa visualización de la solución parcial
 
 **Estructura del código:**
 
 - **Seguir un esquema** dependiendo del tipo de problema
-- Trabajar con **funciones específicas** de BT, por ejemplo:
-  - `poda()`, `esSolucion()`, `movimientoValido()`
-  - Por más que estas sean triviales, ayudan a la claridad
+- Trabajar con **funciones específicas**: `poda()`, `esSolucion()`, `movimientoValido()`
 
 **Testing:**
 
 - Empieza con **casos pequeños** (N=3, N=4)
-- Verifica casos base y bordes
 - Si falla, reduce aún más el problema
 
 ---
@@ -1332,14 +1328,10 @@ layout: center
 class: text-center
 ---
 
-<div class="flex flex-col items-center justify-center h-full">
-  <h1 class="text-6xl font-bold mb-4">¡Gracias! 🎉</h1>
-  <p class="text-2xl mb-8"><b>Backtracking:</b> Una técnica poderosa para resolver problemas de búsqueda sistemática</p>
-  <p class="text-xl"><i>¿Preguntas?</i></p>
-  <br>
-  <div class="text-sm opacity-70">
-    <p>📚 Bibliografia recomendada:</p>
-    <p>Cap 10, Estructuras de datos y algoritmos, Mark Allen Weiss</p>
-    <p><a href="https://www.geeksforgeeks.org/backtracking-introduction/" target="_blank" class="text-blue-500 underline">GeeksforGeeks - Backtracking</a></p>
-  </div>
-</div>
+# Learn More
+
+[Wikipedia](https://en.wikipedia.org/wiki/Backtracking) · [GeeksForGeeks](https://www.geeksforgeeks.org/backtracking-introduction/) · [Visualizador N-Reinas](https://www.cs.usfca.edu/~galles/visualization/RecQueens.html)
+<br>
+<br>
+
+Bibliografia: Cap 10, Estructuras de datos y algoritmos, Mark Allen Weiss
